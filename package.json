@@ -10,7 +10,7 @@
     "generate": "python scripts/generate_zones.py"
   },
   "dependencies": {
-    "@photostructure/tz-lookup": "^11.7.0"
+    "@photostructure/tz-lookup": "^11.8.0"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20260925.1",
